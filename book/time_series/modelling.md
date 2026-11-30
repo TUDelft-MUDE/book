@@ -87,7 +87,7 @@ $$
 \begin{bmatrix}
 1 & t_1 & 0 \\
 \vdots & \vdots & \vdots\\
-1 & t_{259} & 1\\
+1 & t_{259} & 0\\
 1 & t_{260} & 1\\
 \vdots & \vdots & \vdots \\
 1 & t_{1000} & 1 \\
