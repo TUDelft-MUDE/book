@@ -8,6 +8,7 @@ on:
       - synchronize
   schedule:
     - cron: '30 12 * * 5'
+      timezone: 'Europe/Amsterdam'
 
 jobs:
   merge_schedule:

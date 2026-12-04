@@ -131,7 +131,6 @@ parts:
         sections:
         - file: time_series/forecasting_example.ipynb
       - file: time_series/movingAverage.ipynb  
-# START REMOVE-FROM-PUBLISH
     - file: optimization/overview
       sections:
       - file: optimization/origins
@@ -152,7 +151,7 @@ parts:
       - file: optimization/genetic_algorithm
       - file: optimization/airlines_stripped.ipynb
       - file: optimization/project_Amsterdam.md   
-
+# START REMOVE-FROM-PUBLISH
     - file: ml/overview
       title: Machine Learning
       sections:
@@ -233,12 +232,10 @@ parts:
       - external: https://github.com/TUDelft-books/learn-python/blob/2025/book/errors/raise_errors.ipynb
       - external: https://github.com/TUDelft-books/learn-python/blob/2025/book/errors/handling_errors.ipynb
       - file: programming/week_2_4/testing.ipynb
-# START REMOVE-FROM-PUBLISH
     - file: programming/week_2_5
       sections:
       - file: programming/week_2_5/packaging.md
 
-# END REMOVE-FROM-PUBLISH
   - caption: Appendix
     numbered: 2
     style: [romanupper,romanlower]
