@@ -73,6 +73,7 @@ sphinx:
 
   local_extensions:
     html_linkcheck: _ext/
+    changelog_notifications: _ext/
 
 bibtex_bibfiles:
   - _bibliography/references.bib
