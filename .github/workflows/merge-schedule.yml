@@ -6,9 +6,8 @@ on:
       - opened
       - edited
       - synchronize
-  # schedule:
-    # runs at 40 minutes past the hour
-    # - cron: '40 * * * *'
+  schedule:
+    - cron: '30 12 * * 5'
 
 jobs:
   merge_schedule:
