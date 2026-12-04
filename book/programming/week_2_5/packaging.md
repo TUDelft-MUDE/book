@@ -127,7 +127,7 @@ Now, if someone imports your modeul `greet` to their script, the `print()` state
 What you have done so far is to create a `pyproject.toml` file that specifies the build system, metadata, and dependencies of your package. After this, you need to build your package so that it can be installed using `pip`. As explained earlier, building your package involves creating distributable versions of your code that can be easily installed on other machines. 
 
 ```{warning}
-Make sure you have the `setuptools` and `wheel` packages installed before running this command. You can install it using `pip install setuptools wheel`. Also, it'll be good to upgrade to the latest `build` package by running `pip install --upgrade build`.
+Make sure you have the `setuptools` and `wheel` packages installed before running this command. Your `mude-base` environment includes these.
 ```
 
 If you have multiple folders in your project, `pip` might have trouble building your package, because it expects a single folder with all the necessary files. In such cases, you can create a `src` folder and a folder inside there with your package's name. Move all your Python files into this directory. So, now your project structure will look something like this:
