@@ -155,13 +155,11 @@ parts:
     - file: ml/overview
       title: Machine Learning
       sections:
-      - file: ml/knn_interactive
-      - file: ml/decision_theory_interactive
-      - file: ml/linear_models_interactive
-      - file: ml/ridge_sgd_interactive
-      - file: ml/nn_interactive
-        sections:
-        - file: ml/mlp
+      - file: ml/knn.md
+      - file: ml/decision_theory.md
+      - file: ml/linear_models.md
+      - file: ml/ridge_sgd.md
+      - file: ml/nn.md
       - file: ml/review
 
     - file: eva/intro.md
