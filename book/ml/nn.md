@@ -202,7 +202,7 @@ In {doc}`linear models<linear_models>` we used L<sub>2</sub>-regularization to c
 
 ```{iframe} ../_static/elements/element_neural_nets.html?mode=playground
 :width: 100%
-:height: 820px
+:height: 920px
 ```
 
 Train a number of different neural networks with varying hyperparameter settings, and try to understand the influence of all the the parameters on the resulting model. Try to answer the following questions:
