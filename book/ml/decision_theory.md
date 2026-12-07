@@ -3,8 +3,8 @@
 ## Introduction
 
 ```{video} https://www.youtube.com/embed/7JHvoZfSFBY?si=9UvxfuVizLSxkBAy
-:width: 560
-:height: 315
+:width: 560px
+:height: 315px
 ```
 
 In the previous chapter, we built a k-nearest neighbors model and observed the influence of choosing various values for k. We found that choosing k depends, among other things, on the specific dataset used and the noise in the data. By tweaking k, we could get a model which __qualitatively__ fits our data well.
@@ -69,7 +69,7 @@ We now revisit our k-nearest neighbors model with the value of the training loss
 
 ```{iframe} ../_static/elements/element_decision_theory_knn.html?mode=training
 :width: 100%
-:height: 610
+:height: 610px
 ```
 
 ## Model selection
@@ -87,7 +87,7 @@ We repeat the experiment above with an additional validation set for which we co
 
 ```{iframe} ../_static/elements/element_decision_theory_knn.html?mode=validation
 :width: 100%
-:height: 610
+:height: 610px
 ```
 
 __Try it out above!__ How does this compare with your findings from the previous chapter? Note that we now leave 20% of data points out for validation, and that the trained function does not fit them exactly. For a given dataset size, move the $k$ slider until the validation loss is as low as possible. 
@@ -166,7 +166,7 @@ We will now quantify the bias and variance by creating several datasets and aver
 
 ```{iframe} ../_static/elements/element_decision_theory_knn.html?mode=biasvariance
 :width: 100%
-:height: 610
+:height: 610px
 ```
 
 ## Playing around with the plot

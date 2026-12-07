@@ -1,8 +1,8 @@
 # Linear Basis Function Models and Regularization
 
 ```{video} https://www.youtube.com/embed/FAyrV8P6Jx0?si=Ox8PTi-qp4t9r1lV
-:width: 560
-:height: 315
+:width: 560px
+:height: 315px
 ```
 
 ## Linear Basic Function Models
@@ -163,7 +163,7 @@ That is looking much better already. However, the quality of the fit varies sign
 
 ```{iframe} ../_static/elements/element_linear_models.html?mode=polynomial
 :width: 100%
-:height: 720
+:height: 720px
 ```
 
 A few questions that might have crossed your mind when playing with the tool:
@@ -251,7 +251,7 @@ We can use the formulation above in an interactive plot where you can control th
 
 ```{iframe} ../_static/elements/element_linear_models.html?mode=regularization
 :width: 100%
-:height: 660
+:height: 660px
 ```
 
 Play around with the number of radial basis functions and the regularization parameter. Try to answer the following questions:

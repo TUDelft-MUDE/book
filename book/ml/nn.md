@@ -3,8 +3,8 @@
 ## Introduction
 
 ```{video} https://www.youtube.com/embed/n6ycKSB66TQ?si=2OJ_vivw9PQHlk7c
-:width: 560
-:height: 315
+:width: 560px
+:height: 315px
 ```
 
 Recall that in the previous chapters we have applied linear models with basis functions
@@ -102,7 +102,7 @@ In the following interactive plot you can study the influence of the number of n
 
 ```{iframe} ../_static/elements/element_neural_nets.html?mode=flexibility
 :width: 100%
-:height: 800
+:height: 800px
 ```
 
 As you might have noticed, using the default setting of three neurons per layer was not enough for the network to learn the underlying trend in the data. Which number of neurons per layer gave you a visibly good fit? Did you ever spot overfitting?
@@ -158,7 +158,7 @@ Choosing a high number of neurons increases the number of parameters and, theref
 
 ```{iframe} ../_static/elements/element_neural_nets.html?mode=selection
 :width: 100%
-:height: 800
+:height: 800px
 ```
 
 The example above is a good illustration of overfitting. Note how the training loss almost immediately becomes an unreliable estimate of the true expected loss (black line). In contrast, the validation loss (purple line) does not exactly agree with the black line but consistently follows the same trends. Crucially, **the validation loss correctly points to the model with the lowest true loss**, at around $3000$ training epochs. Move the model selection slider there and try to see why the true loss starts to increase from that point on. 
@@ -202,7 +202,7 @@ In {doc}`linear models<linear_models>` we used L<sub>2</sub>-regularization to c
 
 ```{iframe} ../_static/elements/element_neural_nets.html?mode=playground
 :width: 100%
-:height: 820
+:height: 820px
 ```
 
 Train a number of different neural networks with varying hyperparameter settings, and try to understand the influence of all the the parameters on the resulting model. Try to answer the following questions:

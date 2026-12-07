@@ -3,8 +3,8 @@
 ## Introduction
 
 ```{video} https://www.youtube.com/embed/UF53i6ivoxs?si=RzVDU9eGmOuJG1cM
-:width: 560
-:height: 315
+:width: 560px
+:height: 315px
 ```
 
 A very general problem often encountered is predicting some target variable $t$ as a function of a predictor variable $x$, but we only have inaccurate measurements of our target variable. Some examples of possible problems where we can apply this kind of framework are given below:
@@ -50,7 +50,7 @@ Clearly, some value of $k$ between 1 and 100 would give us the best predictions.
 
 ```{iframe} ../_static/elements/element_knn_full.html
 :width: 100%
-:height: 760
+:height: 760px
 ```
 
 ## Playing around with the plots
