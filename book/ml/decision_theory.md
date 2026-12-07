@@ -2,7 +2,10 @@
 
 ## Introduction
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/7JHvoZfSFBY?si=9UvxfuVizLSxkBAy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+```{video} https://www.youtube.com/embed/7JHvoZfSFBY?si=9UvxfuVizLSxkBAy
+:width: 560
+:height: 315
+```
 
 In the previous chapter, we built a k-nearest neighbors model and observed the influence of choosing various values for k. We found that choosing k depends, among other things, on the specific dataset used and the noise in the data. By tweaking k, we could get a model which __qualitatively__ fits our data well.
 
@@ -64,7 +67,10 @@ This is known as the Mean Squared Error (MSE) function.
 
 We now revisit our k-nearest neighbors model with the value of the training loss shown in the plot title:
 
-<iframe src="../_static/elements/element_decision_theory_knn.html?mode=training" width="100%" height="610" frameborder="0"></iframe>
+```{iframe} ../_static/elements/element_decision_theory_knn.html?mode=training
+:width: 100%
+:height: 610
+```
 
 ## Model selection
 For $k = 1$ our loss function goes to exactly zero, yet the resulting model will not yield good predictions for unseen data. Our model has fitted the noise in the dataset, and therefore does not generalize well. We say that we have __overfitted__ our model to the training data. Clearly, evaluating the squared loss solely on our training points does not suffice if our goal is to make an informed choice for $k$.
@@ -79,7 +85,10 @@ To solve this problem a validation set is introduced. This set consists of diffe
 
 We repeat the experiment above with an additional validation set for which we compute the validation loss. This validation error represents the error we obtain when making new predictions that were hidden from the model during training and is therefore a much better indication for assessing our model compared to the training error. Minimizing the error on this validation set allows us to find a good value for k.
 
-<iframe src="../_static/elements/element_decision_theory_knn.html?mode=validation" width="100%" height="610" frameborder="0"></iframe>
+```{iframe} ../_static/elements/element_decision_theory_knn.html?mode=validation
+:width: 100%
+:height: 610
+```
 
 __Try it out above!__ How does this compare with your findings from the previous chapter? Note that we now leave 20% of data points out for validation, and that the trained function does not fit them exactly. For a given dataset size, move the $k$ slider until the validation loss is as low as possible. 
 
@@ -155,7 +164,10 @@ Looking back at the plot above, try to answer the following questions:
 
 We will now quantify the bias and variance by creating several datasets and averaging over them, following the equations above. Notice that computing the expressions above is only possible here because we know the ground truth in this example, that is, we know what the perfect model $h(\mathbf{x})$ should look like.
 
-<iframe src="../_static/elements/element_decision_theory_knn.html?mode=biasvariance" width="100%" height="610" frameborder="0"></iframe>
+```{iframe} ../_static/elements/element_decision_theory_knn.html?mode=biasvariance
+:width: 100%
+:height: 610
+```
 
 ## Playing around with the plot
 Understanding bias and variance is critical for any method you use, and this will come back in many of the following lectures. Being able to answer some of the following questions can help you understand what is going on:

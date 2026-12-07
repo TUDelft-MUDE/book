@@ -2,7 +2,10 @@
 
 ## Introduction
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/n6ycKSB66TQ?si=2OJ_vivw9PQHlk7c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+```{video} https://www.youtube.com/embed/n6ycKSB66TQ?si=2OJ_vivw9PQHlk7c
+:width: 560
+:height: 315
+```
 
 Recall that in the previous chapters we have applied linear models with basis functions
 
@@ -97,7 +100,10 @@ for i, hp1 in enumerate(hp1vals):
 
 In the following interactive plot you can study the influence of the number of neurons per layer on model prediction. The number of hidden layers is fixed at two. You have to click the re-run button to retrain the model after varying the parameter. **Be aware that the required computations can take a few moments to run.** Hide the table of contents to see the full image.
 
-<iframe src="../_static/elements/element_neural_nets.html?mode=flexibility" width="100%" height="800" frameborder="0"></iframe>
+```{iframe} ../_static/elements/element_neural_nets.html?mode=flexibility
+:width: 100%
+:height: 800
+```
 
 As you might have noticed, using the default setting of three neurons per layer was not enough for the network to learn the underlying trend in the data. Which number of neurons per layer gave you a visibly good fit? Did you ever spot overfitting?
 
@@ -150,7 +156,10 @@ t_train = t[idcs_train]
 
 Choosing a high number of neurons increases the number of parameters and, therefore, slows down training. In addition, it can make the model too flexible and prone to overfitting. It is therefore good practive to always monitor the predictive capability of a NN on a validation set. First, run the model below, then, select the model you think best fits the data by pulling the corresponding slider. At which epoch do you find the best model?
 
-<iframe src="../_static/elements/element_neural_nets.html?mode=selection" width="100%" height="800" frameborder="0"></iframe>
+```{iframe} ../_static/elements/element_neural_nets.html?mode=selection
+:width: 100%
+:height: 800
+```
 
 The example above is a good illustration of overfitting. Note how the training loss almost immediately becomes an unreliable estimate of the true expected loss (black line). In contrast, the validation loss (purple line) does not exactly agree with the black line but consistently follows the same trends. Crucially, **the validation loss correctly points to the model with the lowest true loss**, at around $3000$ training epochs. Move the model selection slider there and try to see why the true loss starts to increase from that point on. 
 
@@ -191,7 +200,10 @@ where care should be of course taken to properly normalize the datasets. The los
 
 In {doc}`linear models<linear_models>` we used L<sub>2</sub>-regularization to control the model complexity. The application of this technique to neural networks is straightforward, and will therefore not be demonstrated here. Instead, we will focus on the impact of the number of trainable parameters and the number of samples on overfitting. The ability to display our models at different stages of the training phase will help us to find and inspect particularly good or bad models.
 
-<iframe src="../_static/elements/element_neural_nets.html?mode=playground" width="100%" height="820" frameborder="0"></iframe>
+```{iframe} ../_static/elements/element_neural_nets.html?mode=playground
+:width: 100%
+:height: 820
+```
 
 Train a number of different neural networks with varying hyperparameter settings, and try to understand the influence of all the the parameters on the resulting model. Try to answer the following questions:
 

@@ -1,6 +1,9 @@
 # Linear Basis Function Models and Regularization
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/FAyrV8P6Jx0?si=Ox8PTi-qp4t9r1lV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+```{video} https://www.youtube.com/embed/FAyrV8P6Jx0?si=Ox8PTi-qp4t9r1lV
+:width: 560
+:height: 315
+```
 
 ## Linear Basic Function Models
 So far, we have been using a non-parametric model with k-nearest neighbors, meaning we needed access to the whole training dataset for each prediction. We will now focus on parametric models, namely linear models with basis functions. Parametric models are defined by a finite set of parameters calibrated in a training step. All we need for a prediction then are the parameter values. There is no longer a need to carry the whole dataset with us; the information used to make predictions is encoded in the model parameters. Once again, we will employ the simple sine function to demonstrate the concepts presented in this chapter.
@@ -158,7 +161,10 @@ That is looking much better already. However, the quality of the fit varies sign
 - The seed can be updated to generate new random data sets
 - The truth can be hidden to simulate a situation that is closer to a practical setting
 
-<iframe src="../_static/elements/element_linear_models.html?mode=polynomial" width="100%" height="720" frameborder="0"></iframe>
+```{iframe} ../_static/elements/element_linear_models.html?mode=polynomial
+:width: 100%
+:height: 720
+```
 
 A few questions that might have crossed your mind when playing with the tool:
 
@@ -243,7 +249,10 @@ $$
 
 We can use the formulation above in an interactive plot where you can control the dataset size, number of radial bases and the magnitude of the regularization parameter $\lambda$:
 
-<iframe src="../_static/elements/element_linear_models.html?mode=regularization" width="100%" height="660" frameborder="0"></iframe>
+```{iframe} ../_static/elements/element_linear_models.html?mode=regularization
+:width: 100%
+:height: 660
+```
 
 Play around with the number of radial basis functions and the regularization parameter. Try to answer the following questions:
 

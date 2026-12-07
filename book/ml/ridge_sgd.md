@@ -2,7 +2,10 @@
 
 ## Introduction
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Xy_1cRy9AOU?si=a0SnL6hmAtQHNyOU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+```{video} https://www.youtube.com/embed/Xy_1cRy9AOU?si=a0SnL6hmAtQHNyOU
+:width: 560
+:height: 315
+```
 
 For now, we used the same dataset at once. In some situations, it might be beneficial or necessary to look at only a part of the dataset, e.g., when
 
