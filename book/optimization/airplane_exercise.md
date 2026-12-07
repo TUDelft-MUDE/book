@@ -91,7 +91,7 @@ $${x_{ij}} \ge 0$$
 ```
 
 ### Task 2
-Model the problem in Python using Gurobi.
+Model the problem in Python using Pyomo+HiGhS.
 
 ````{admonition} Solution
 :class: tip, dropdown
