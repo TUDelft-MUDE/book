@@ -138,6 +138,7 @@ parts:
       - file: optimization/taxonomy
       - file: optimization/sand_and_clay
         sections:
+        - file: optimization/pyomo_HiGHS_student_manual.ipynb
         - file: optimization/claysand_stripped_new.ipynb
       - file: optimization/augmented_form
       - file: optimization/sand_and_clay_simplex
