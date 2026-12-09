@@ -38,7 +38,7 @@ Build the mathematical programming model in order to define the amount of cargo 
 | Type III  | $x_{31}$   | $x_{32}$ | $x_{33}$ |
 | Type IV   | $x_{41}$   | $x_{42}$ | $x_{43}$ |
 
-$x_{ij}$: weight of cargo of type $i$ in position $i$ in the airplane
+$x_{ij}$: weight of cargo of type $i$ in position $j$ in the airplane
 with $ i \in  1,2,3,4$ and $ j \in 1,2,3 $
 Note: you can use as unit of the variables the volume too but in that case the constraints are going to be slightly different
 
