@@ -109,7 +109,7 @@ What is the distribution of cargo for the optimal solution?
 ````{admonition} Solution
 :class: tip, dropdown
 
-```{figure} https://github.com/TUDelft-MUDE/source-files/raw/main/file/airplane2.png
+```{figure} https://github.com/TUDelft-MUDE/source-files/raw/main/file/airplane_notebook.png
 ---
 height: 300px
 ---
@@ -120,9 +120,12 @@ Distribution airplane problem. Note that several solutions may be equally optima
 height: 300px
 ---
 An alternative result using Gurobi, a different solver. 
-```
+``````{figure} https://github.com/TUDelft-MUDE/source-files/raw/main/file/airplane2.png
+---
+height: 300px
+---
+Yet another one!
 
-```
 ````
 
 
