@@ -148,8 +148,7 @@ parts:
       - file: optimization/some_constraints
       - file: optimization/pyomo_HiGHS_student_manual.ipynb
         sections:
-        - file: optimization/pyomo_HiGHS_student_manual_exercise.ipynb
-      - file: optimization/claysand_stripped_new.ipynb
+        - file: optimization/claysand_stripped_new.ipynb
       - file: optimization/genetic_algorithm
       - file: optimization/airlines_stripped.ipynb
       - file: optimization/project_Amsterdam.md   
