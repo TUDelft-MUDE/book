@@ -152,7 +152,6 @@ parts:
       - file: optimization/genetic_algorithm
       - file: optimization/airlines_stripped.ipynb
       - file: optimization/project_Amsterdam.md   
-# START REMOVE-FROM-PUBLISH
     - file: ml/overview
       title: Machine Learning
       sections:
@@ -162,7 +161,7 @@ parts:
       - file: ml/ridge_sgd.md
       - file: ml/nn.md
       - file: ml/review
-
+# START REMOVE-FROM-PUBLISH
     - file: eva/intro.md
       sections:
       - file: eva/extreme.md
