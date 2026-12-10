@@ -137,9 +137,6 @@ parts:
       - file: optimization/general
       - file: optimization/taxonomy
       - file: optimization/sand_and_clay
-        sections:
-        - file: optimization/pyomo_HiGHS_student_manual.ipynb
-        - file: optimization/claysand_stripped_new.ipynb
       - file: optimization/augmented_form
       - file: optimization/sand_and_clay_simplex
         sections:
@@ -149,6 +146,10 @@ parts:
           - file: optimization/airplane_original_stripped.ipynb
       - file: optimization/integer_programming
       - file: optimization/some_constraints
+      - file: optimization/pyomo_HiGHS_student_manual.ipynb
+        sections:
+        - file: optimization/pyomo_HiGHS_student_manual_exercise.ipynb
+      - file: optimization/claysand_stripped_new.ipynb
       - file: optimization/genetic_algorithm
       - file: optimization/airlines_stripped.ipynb
       - file: optimization/project_Amsterdam.md   
