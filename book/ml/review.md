@@ -11,7 +11,7 @@
 :nocaption:
 
 ```{figure} https://github.com/TUDelft-MUDE/source-files/raw/main/file/ml_quiz.png
-:width: 600px
+:width: 700px
 ```
 
 Look at the two models above. Both are trained with $N = 10$ data points but with models with
@@ -37,7 +37,7 @@ different levels of complexity. From the options below, mark all that apply:
 :nocaption:
 
 ```{figure} https://github.com/TUDelft-MUDE/source-files/raw/main/file/ml_quiz_2.png
-:width: 300px
+:width: 700px
 ```
 
 The neural network above (left plot, orange line) is trained on a small dataset with $N = 10$ training points. Assume you have access to the ground truth (left plot, black) and an accurate estimation of the expected prediction error (right plot, black). The training loss computed on the $N = 10$ dataset is also plotted (right plot, blue). This model highly overfits the training data. From the following options, mark the ones that represent valid approaches to alleviate this overfitting:
