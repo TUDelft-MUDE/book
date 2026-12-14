@@ -11,31 +11,7 @@
 :nocaption:
 
 ```{figure} https://github.com/TUDelft-MUDE/source-files/raw/main/file/ml_quiz.png
-```
-
-Look at the two models above. Both are trained with $N = 10$ data points but with models with
-different levels of complexity. From the options below, mark all that apply:
-
----
-[ ] The model on the left has high bias and very low variance
-> It is the opposite, the model on the left has very high variance
-[x] The model on the right is much less sensitive to specific realizations of a $N = 10$ dataset than the model on the left
-[x] The model on the left is more sensitive to noise than the one on the right
-[ ] Comparing the training loss of both models, the one on the right would have a much lower value.
-> Models with high bias tend to have higher training loss
----
-
-::::
-
-::::{question}
-:type: multiple-choice
-:variant: multiple-select
-:admonition:
-:class: exercise
-:columns: 1
-:nocaption:
-
-```{figure} https://github.com/TUDelft-MUDE/source-files/raw/main/file/ml_quiz.png
+:width: 600px
 ```
 
 Look at the two models above. Both are trained with $N = 10$ data points but with models with
@@ -61,6 +37,33 @@ different levels of complexity. From the options below, mark all that apply:
 :nocaption:
 
 ```{figure} https://github.com/TUDelft-MUDE/source-files/raw/main/file/ml_quiz_2.png
+:width: 600px
+```
+
+Look at the two models above. Both are trained with $N = 10$ data points but with models with
+different levels of complexity. From the options below, mark all that apply:
+
+---
+[ ] The model on the left has high bias and very low variance
+> It is the opposite, the model on the left has very high variance
+[x] The model on the right is much less sensitive to specific realizations of a $N = 10$ dataset than the model on the left
+[x] The model on the left is more sensitive to noise than the one on the right
+[ ] Comparing the training loss of both models, the one on the right would have a much lower value.
+> Models with high bias tend to have higher training loss
+---
+
+::::
+
+::::{question}
+:type: multiple-choice
+:variant: multiple-select
+:admonition:
+:class: exercise
+:columns: 1
+:nocaption:
+
+```{figure} https://github.com/TUDelft-MUDE/source-files/raw/main/file/ml_quiz_3.png
+:width: 300px
 ```
 
 The neural network above (left plot, orange line) is trained on a small dataset with $N = 10$ training points. Assume you have access to the ground truth (left plot, black) and an accurate estimation of the expected prediction error (right plot, black). The training loss computed on the $N = 10$ dataset is also plotted (right plot, blue). This model highly overfits the training data. From the following options, mark the ones that represent valid approaches to alleviate this overfitting:
