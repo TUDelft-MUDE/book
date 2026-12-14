@@ -37,32 +37,6 @@ different levels of complexity. From the options below, mark all that apply:
 :nocaption:
 
 ```{figure} https://github.com/TUDelft-MUDE/source-files/raw/main/file/ml_quiz_2.png
-:width: 600px
-```
-
-Look at the two models above. Both are trained with $N = 10$ data points but with models with
-different levels of complexity. From the options below, mark all that apply:
-
----
-[ ] The model on the left has high bias and very low variance
-> It is the opposite, the model on the left has very high variance
-[x] The model on the right is much less sensitive to specific realizations of a $N = 10$ dataset than the model on the left
-[x] The model on the left is more sensitive to noise than the one on the right
-[ ] Comparing the training loss of both models, the one on the right would have a much lower value.
-> Models with high bias tend to have higher training loss
----
-
-::::
-
-::::{question} Question 3
-:type: multiple-choice
-:variant: multiple-select
-:admonition:
-:class: exercise
-:columns: 1
-:nocaption:
-
-```{figure} https://github.com/TUDelft-MUDE/source-files/raw/main/file/ml_quiz_3.png
 :width: 300px
 ```
 
@@ -79,13 +53,17 @@ The neural network above (left plot, orange line) is trained on a small dataset 
 
 ::::
 
-::::{question} Question 4
+::::{question} Question 3
 :type: multiple-choice
 :variant: single-select
 :admonition:
 :class: exercise
 :columns: 1
 :nocaption:
+
+```{figure} https://github.com/TUDelft-MUDE/source-files/raw/main/file/ml_quiz_3.png
+:width: 300px
+```
 
 To train a regression model, you decide to split the original dataset into training, validation and test portions. You then use Stochastic Gradient Descent (SGD) to train the model for a number of epochs. Logging the values of the loss function computed with these different sets, you plot their evolution with the number of training epochs and get the result you can see above. At which point would you stop training the model?
 
@@ -102,7 +80,7 @@ To train a regression model, you decide to split the original dataset into train
 
 ::::
 
-::::{question} Question 5
+::::{question} Question 4
 :type: multiple-choice
 :variant: multiple-select
 :admonition:
@@ -124,7 +102,7 @@ Mark all the options that are true about the different types of machine learning
 
 ::::
 
-::::{question} Question 6
+::::{question} Question 5
 :type: multiple-choice
 :variant: multiple-select
 :admonition:
