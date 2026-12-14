@@ -160,7 +160,7 @@ parts:
       - file: ml/linear_models.md
       - file: ml/ridge_sgd.md
       - file: ml/nn.md
-      - file: ml/review
+      - file: ml/review.md
 # START REMOVE-FROM-PUBLISH
     - file: eva/intro.md
       sections:
