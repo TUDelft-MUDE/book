@@ -124,7 +124,7 @@ Mark all the options that are true about the different types of machine learning
 
 ::::
 
-::::{question}
+::::{question} Question 6
 :type: multiple-choice
 :variant: multiple-select
 :admonition:
