@@ -2,7 +2,7 @@
 
 ## Multiple choice questions
 
-::::{question}
+::::{question} Question 1
 :type: multiple-choice
 :variant: multiple-select
 :admonition:
@@ -28,7 +28,7 @@ different levels of complexity. From the options below, mark all that apply:
 
 ::::
 
-::::{question}
+::::{question} Question 2
 :type: multiple-choice
 :variant: multiple-select
 :admonition:
@@ -54,7 +54,7 @@ different levels of complexity. From the options below, mark all that apply:
 
 ::::
 
-::::{question}
+::::{question} Question 3
 :type: multiple-choice
 :variant: multiple-select
 :admonition:
@@ -79,16 +79,13 @@ The neural network above (left plot, orange line) is trained on a small dataset 
 
 ::::
 
-::::{question}
+::::{question} Question 4
 :type: multiple-choice
 :variant: single-select
 :admonition:
 :class: exercise
 :columns: 1
 :nocaption:
-
-```{figure} https://github.com/TUDelft-MUDE/source-files/raw/main/file/ml_quiz_3.png
-```
 
 To train a regression model, you decide to split the original dataset into training, validation and test portions. You then use Stochastic Gradient Descent (SGD) to train the model for a number of epochs. Logging the values of the loss function computed with these different sets, you plot their evolution with the number of training epochs and get the result you can see above. At which point would you stop training the model?
 
@@ -105,7 +102,7 @@ To train a regression model, you decide to split the original dataset into train
 
 ::::
 
-::::{question}
+::::{question} Question 5
 :type: multiple-choice
 :variant: multiple-select
 :admonition:
