@@ -161,7 +161,6 @@ parts:
       - file: ml/ridge_sgd.md
       - file: ml/nn.md
       - file: ml/review.md
-# START REMOVE-FROM-PUBLISH
     - file: eva/intro.md
       sections:
       - file: eva/extreme.md
@@ -187,7 +186,7 @@ parts:
         - file: eva/Bernoulli.md
         - file: eva/videos.md
           title: EVA videos 
-    
+# START REMOVE-FROM-PUBLISH    
     - file: risk_reliability/00RiskRelIntro.md
       title: Risk and Reliability
       sections:
