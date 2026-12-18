@@ -2,10 +2,10 @@
 
 [TeachBooks Versioning](https://teachbooks.io/manual/features/versioning.html) is used (a special type of semantic numbering for educational purposes) with generic format `v<academic_year>.<additions>.<errata>`, with an additional `.pre-release` added for incomplete books.
 
-## 2026-12-18: v2026.17.0.pre-release
+## 2026-12-18: v2026.16.0.pre-release
 - Added [](./eva/overview.md)
 
-## 2026-12-12: v2026.16.1.pre-release
+## 2026-12-12: v2026.15.1.pre-release
 - Fixed [](./ml/review.md)
 
 ## 2026-12-12: v2026.15.0.pre-release
